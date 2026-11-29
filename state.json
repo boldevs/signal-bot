@@ -17,11 +17,11 @@
   },
   "last_alert": {
     "ADAUSDT": {
-      "candle_time": "2026-11-28T15:00:00+00:00",
+      "candle_time": "2026-11-29T12:30:00+00:00",
       "side": "SHORT"
     },
     "AVAXUSDT": {
-      "candle_time": "2026-11-28T22:00:00+00:00",
+      "candle_time": "2026-11-29T12:30:00+00:00",
       "side": "SHORT"
     },
     "BNBUSDT": {
@@ -29,7 +29,7 @@
       "side": "SHORT"
     },
     "BTCUSDT": {
-      "candle_time": "2026-11-28T15:15:00+00:00",
+      "candle_time": "2026-11-29T13:00:00+00:00",
       "side": "SHORT"
     },
     "DOGEUSDT": {
@@ -65,7 +65,7 @@
       "side": "LONG"
     },
     "XRPUSDT": {
-      "candle_time": "2026-11-28T15:15:00+00:00",
+      "candle_time": "2026-11-29T12:30:00+00:00",
       "side": "SHORT"
     }
   },

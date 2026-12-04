@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-03T17:11:12.138464+00:00",
+    "checked_at": "2026-12-04T09:09:45.976520+00:00",
     "events": [
       {
         "currency": "JPY",
@@ -35,7 +35,7 @@
       "side": "LONG"
     },
     "BNBUSDT": {
-      "candle_time": "2026-12-03T21:00:00+00:00",
+      "candle_time": "2026-12-04T10:30:00+00:00",
       "side": "SHORT"
     },
     "BTCUSDT": {
@@ -51,7 +51,7 @@
       "side": "SHORT"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-03T22:00:00+00:00",
+      "candle_time": "2026-12-04T10:30:00+00:00",
       "side": "SHORT"
     },
     "GBP/USD:15m": {
@@ -67,7 +67,7 @@
       "side": "SHORT"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-03T20:45:00+00:00",
+      "candle_time": "2026-12-04T13:00:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
@@ -79,8 +79,8 @@
       "side": "SHORT"
     }
   },
-  "last_fx_daily_date": "2026-12-02",
-  "last_summary_date": "2026-12-03",
+  "last_fx_daily_date": "2026-12-04",
+  "last_summary_date": "2026-12-04",
   "seen_events": [
     "923e9984078f",
     "c93d41de1ccb",
@@ -246,18 +246,6 @@
     "11975dc80350"
   ],
   "seen_macro": [
-    "9d147fcc3e1f",
-    "a0e01a7c2c97",
-    "377aca7d79f4",
-    "eb753f46e0dc",
-    "a073c8aa15db",
-    "511cc5cede7d",
-    "a7e4d4919e85",
-    "622fd997f9a0",
-    "4304b70d8343",
-    "7218bf83fd76",
-    "9cf8aad819d8",
-    "68def7ba12aa",
     "5ee5278176e0",
     "e1393016d1fa",
     "63e0dc5c8950",
@@ -545,7 +533,19 @@
     "45b9427da2c3",
     "0c342a22a317",
     "4657c0e2007a",
-    "3f4a59a86e4a"
+    "3f4a59a86e4a",
+    "5dce2a7f8da8",
+    "d83852d40171",
+    "635fef581c37",
+    "333f3d5c4dfe",
+    "1bf018cd8dd9",
+    "5bf0f22d18b3",
+    "4146f111f766",
+    "7499701032b0",
+    "52ba08bd3f30",
+    "2b4a27e69bff",
+    "4c43a2874372",
+    "c602ddae7c2b"
   ],
   "tg_offset": null
 }

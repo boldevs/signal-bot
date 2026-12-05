@@ -31,23 +31,23 @@
       "side": "SHORT"
     },
     "AVAXUSDT": {
-      "candle_time": "2026-12-01T06:45:00+00:00",
-      "side": "LONG"
+      "candle_time": "2026-12-05T17:00:00+00:00",
+      "side": "SHORT"
     },
     "BNBUSDT": {
-      "candle_time": "2026-12-04T10:30:00+00:00",
+      "candle_time": "2026-12-05T18:30:00+00:00",
       "side": "SHORT"
     },
     "BTCUSDT": {
-      "candle_time": "2026-12-05T07:30:00+00:00",
+      "candle_time": "2026-12-05T18:30:00+00:00",
       "side": "SHORT"
     },
     "DOGEUSDT": {
-      "candle_time": "2026-12-05T08:45:00+00:00",
+      "candle_time": "2026-12-05T18:30:00+00:00",
       "side": "SHORT"
     },
     "ETHUSDT": {
-      "candle_time": "2026-12-05T11:15:00+00:00",
+      "candle_time": "2026-12-05T18:30:00+00:00",
       "side": "SHORT"
     },
     "EUR/USD:15m": {
@@ -59,11 +59,11 @@
       "side": "SHORT"
     },
     "LINKUSDT": {
-      "candle_time": "2026-12-03T18:00:00+00:00",
+      "candle_time": "2026-12-05T18:30:00+00:00",
       "side": "SHORT"
     },
     "SOLUSDT": {
-      "candle_time": "2026-12-05T04:45:00+00:00",
+      "candle_time": "2026-12-05T17:00:00+00:00",
       "side": "SHORT"
     },
     "USD/JPY:15m": {
@@ -253,7 +253,6 @@
     "8854da43371d"
   ],
   "seen_macro": [
-    "819ebc8c24cf",
     "f21b60581ea3",
     "a92b4691dae7",
     "596db541ca93",
@@ -552,7 +551,8 @@
     "ab0be2ebaf05",
     "51b1de4a1896",
     "f05d602182c3",
-    "5cc2b56d6f37"
+    "5cc2b56d6f37",
+    "dde6f5de1c03"
   ],
   "tg_offset": null
 }

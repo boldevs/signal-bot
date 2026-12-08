@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-07T11:25:04.729880+00:00",
+    "checked_at": "2026-12-08T00:38:40.483610+00:00",
     "events": [
       {
         "currency": "EUR",
@@ -61,7 +61,7 @@
       "side": "SHORT"
     },
     "AVAXUSDT": {
-      "candle_time": "2026-12-05T17:00:00+00:00",
+      "candle_time": "2026-12-08T02:30:00+00:00",
       "side": "SHORT"
     },
     "BNBUSDT": {
@@ -81,11 +81,11 @@
       "side": "SHORT"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-07T16:00:00+00:00",
+      "candle_time": "2026-12-08T05:30:00+00:00",
       "side": "LONG"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-07T16:30:00+00:00",
+      "candle_time": "2026-12-08T05:45:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
@@ -93,15 +93,15 @@
       "side": "SHORT"
     },
     "SOLUSDT": {
-      "candle_time": "2026-12-06T21:15:00+00:00",
-      "side": "LONG"
-    },
-    "USD/JPY:15m": {
-      "candle_time": "2026-12-07T15:45:00+00:00",
+      "candle_time": "2026-12-08T02:30:00+00:00",
       "side": "SHORT"
     },
+    "USD/JPY:15m": {
+      "candle_time": "2026-12-08T04:45:00+00:00",
+      "side": "LONG"
+    },
     "XAU/USD:15m": {
-      "candle_time": "2026-12-07T14:30:00+00:00",
+      "candle_time": "2026-12-08T05:30:00+00:00",
       "side": "LONG"
     },
     "XRPUSDT": {
@@ -109,8 +109,8 @@
       "side": "LONG"
     }
   },
-  "last_fx_daily_date": "2026-12-07",
-  "last_summary_date": "2026-12-07",
+  "last_fx_daily_date": "2026-12-08",
+  "last_summary_date": "2026-12-08",
   "seen_events": [
     "923e9984078f",
     "c93d41de1ccb",
@@ -288,11 +288,12 @@
     "45124cb1bf0e",
     "2500e6dfb28e",
     "42ea068f8046",
-    "97f7cd56a377"
+    "97f7cd56a377",
+    "436d023385ea",
+    "4cf2757b1380",
+    "31d9f2b0efe9"
   ],
   "seen_macro": [
-    "8148511be80b",
-    "293d4ddf7d10",
     "8f0c213f8db7",
     "c2ba7849f14d",
     "33d4398b1b94",
@@ -590,7 +591,9 @@
     "dde6f5de1c03",
     "92f1806291ff",
     "fd108b331ef8",
-    "7659b42d11a2"
+    "7659b42d11a2",
+    "67cd7c290cbe",
+    "a9503d736b6c"
   ],
   "tg_offset": null
 }

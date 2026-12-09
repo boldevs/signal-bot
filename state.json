@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-08T11:15:28.603753+00:00",
+    "checked_at": "2026-12-08T22:25:33.637636+00:00",
     "events": [
       {
         "currency": "EUR",
@@ -81,12 +81,12 @@
       "side": "SHORT"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-08T15:00:00+00:00",
-      "side": "SHORT"
+      "candle_time": "2026-12-09T02:30:00+00:00",
+      "side": "LONG"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-08T14:45:00+00:00",
-      "side": "SHORT"
+      "candle_time": "2026-12-09T01:45:00+00:00",
+      "side": "LONG"
     },
     "LINKUSDT": {
       "candle_time": "2026-12-07T16:15:00+00:00",
@@ -97,11 +97,11 @@
       "side": "SHORT"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-08T14:30:00+00:00",
+      "candle_time": "2026-12-09T03:30:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
-      "candle_time": "2026-12-08T16:15:00+00:00",
+      "candle_time": "2026-12-09T03:00:00+00:00",
       "side": "LONG"
     },
     "XRPUSDT": {
@@ -109,8 +109,8 @@
       "side": "LONG"
     }
   },
-  "last_fx_daily_date": "2026-12-08",
-  "last_summary_date": "2026-12-08",
+  "last_fx_daily_date": "2026-12-09",
+  "last_summary_date": "2026-12-09",
   "seen_events": [
     "923e9984078f",
     "c93d41de1ccb",
@@ -291,17 +291,10 @@
     "97f7cd56a377",
     "436d023385ea",
     "4cf2757b1380",
-    "31d9f2b0efe9"
+    "31d9f2b0efe9",
+    "e54d663df241"
   ],
   "seen_macro": [
-    "b93582f933b2",
-    "cd8ae3d475d6",
-    "0241c2817de7",
-    "eb4f968f8664",
-    "fdb3c99968fa",
-    "0be671f4fb28",
-    "3263dffa9f91",
-    "84598606b278",
     "ae9c32a0c7ef",
     "f6e3baddf833",
     "677c7c5d4011",
@@ -593,7 +586,15 @@
     "72a852f1852e",
     "26e5f0a7088d",
     "75c9e1022b21",
-    "41936fab680a"
+    "41936fab680a",
+    "28cf7314c3e4",
+    "ae0a26534480",
+    "5eb98fe92ba5",
+    "993da2d6d9f6",
+    "4dcc4719db2e",
+    "e196356edc8b",
+    "8db329510350",
+    "ce866df1ee10"
   ],
   "tg_offset": null
 }

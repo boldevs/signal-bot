@@ -65,8 +65,8 @@
       "side": "LONG"
     },
     "BNBUSDT": {
-      "candle_time": "2026-12-11T04:45:00+00:00",
-      "side": "SHORT"
+      "candle_time": "2026-12-12T10:45:00+00:00",
+      "side": "LONG"
     },
     "BTCUSDT": {
       "candle_time": "2026-12-11T07:15:00+00:00",
@@ -77,8 +77,10 @@
       "side": "SHORT"
     },
     "ETHUSDT": {
-      "candle_time": "2026-12-11T06:45:00+00:00",
-      "side": "SHORT"
+      "candle_time": "2026-12-12T12:45:00+00:00",
+      "msg_id": 606,
+      "sent_at": "2026-12-12T13:02:18.100353+00:00",
+      "side": "LONG"
     },
     "EUR/USD:15m": {
       "candle_time": "2026-12-11T21:30:00+00:00",
@@ -89,7 +91,7 @@
       "side": "SHORT"
     },
     "LINKUSDT": {
-      "candle_time": "2026-12-07T16:15:00+00:00",
+      "candle_time": "2026-12-12T14:45:00+00:00",
       "side": "SHORT"
     },
     "SOLUSDT": {
@@ -110,7 +112,7 @@
     }
   },
   "last_fx_daily_date": "2026-12-11",
-  "last_summary_date": "2026-12-11",
+  "last_summary_date": "2026-12-12",
   "seen_events": [
     "923e9984078f",
     "c93d41de1ccb",
@@ -305,8 +307,6 @@
     "be99bb03f6ba"
   ],
   "seen_macro": [
-    "64329497c1f5",
-    "e4ac1efefd7d",
     "a119696914f4",
     "a170f868be92",
     "3bc5d06c9463",
@@ -604,7 +604,9 @@
     "f997daf6f09a",
     "1365a13325f5",
     "094d0b830ba2",
-    "5ddf1b04c763"
+    "5ddf1b04c763",
+    "9d3677e8ecb7",
+    "b34eda6e5962"
   ],
   "tg_offset": null
 }

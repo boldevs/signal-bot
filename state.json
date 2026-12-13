@@ -1,56 +1,81 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-11T19:21:03.868661+00:00",
+    "checked_at": "2026-12-13T21:00:30.274136+00:00",
     "events": [
       {
-        "currency": "EUR",
-        "time": "2026-12-07T13:30:00+00:00",
-        "title": "ECB President-Designate Hernandez de Cos Speaks"
+        "currency": "GBP",
+        "time": "2026-12-15T07:00:00+00:00",
+        "title": "Unemployment Rate"
       },
       {
         "currency": "USD",
-        "time": "2026-12-09T19:00:00+00:00",
-        "title": "Federal Funds Rate"
+        "time": "2026-12-15T13:30:00+00:00",
+        "title": "Core PPI m/m"
       },
       {
         "currency": "USD",
-        "time": "2026-12-09T19:00:00+00:00",
-        "title": "FOMC Economic Projections"
-      },
-      {
-        "currency": "USD",
-        "time": "2026-12-09T19:00:00+00:00",
-        "title": "FOMC Statement"
-      },
-      {
-        "currency": "USD",
-        "time": "2026-12-09T19:30:00+00:00",
-        "title": "FOMC Press Conference"
-      },
-      {
-        "currency": "USD",
-        "time": "2026-12-10T13:30:00+00:00",
-        "title": "Core CPI m/m"
-      },
-      {
-        "currency": "USD",
-        "time": "2026-12-10T13:30:00+00:00",
-        "title": "Core CPI y/y"
-      },
-      {
-        "currency": "USD",
-        "time": "2026-12-10T13:30:00+00:00",
-        "title": "CPI m/m"
-      },
-      {
-        "currency": "USD",
-        "time": "2026-12-10T13:30:00+00:00",
-        "title": "CPI y/y"
+        "time": "2026-12-15T13:30:00+00:00",
+        "title": "PPI m/m"
       },
       {
         "currency": "GBP",
-        "time": "2026-12-11T07:00:00+00:00",
-        "title": "GDP m/m"
+        "time": "2026-12-16T07:00:00+00:00",
+        "title": "CPI y/y"
+      },
+      {
+        "currency": "USD",
+        "time": "2026-12-16T13:30:00+00:00",
+        "title": "Core Retail Sales m/m"
+      },
+      {
+        "currency": "USD",
+        "time": "2026-12-16T13:30:00+00:00",
+        "title": "Retail Sales m/m"
+      },
+      {
+        "currency": "GBP",
+        "time": "2026-12-17T12:00:00+00:00",
+        "title": "Monetary Policy Summary"
+      },
+      {
+        "currency": "GBP",
+        "time": "2026-12-17T12:00:00+00:00",
+        "title": "MPC Official Bank Rate Votes"
+      },
+      {
+        "currency": "GBP",
+        "time": "2026-12-17T12:00:00+00:00",
+        "title": "Official Bank Rate"
+      },
+      {
+        "currency": "EUR",
+        "time": "2026-12-17T13:15:00+00:00",
+        "title": "Main Refinancing Rate"
+      },
+      {
+        "currency": "EUR",
+        "time": "2026-12-17T13:15:00+00:00",
+        "title": "Monetary Policy Statement"
+      },
+      {
+        "currency": "EUR",
+        "time": "2026-12-17T13:45:00+00:00",
+        "title": "ECB Press Conference"
+      },
+      {
+        "currency": "JPY",
+        "time": "2026-12-18T03:30:00+00:00",
+        "title": "BOJ Policy Rate"
+      },
+      {
+        "currency": "JPY",
+        "time": "2026-12-18T03:30:00+00:00",
+        "title": "Monetary Policy Statement"
+      },
+      {
+        "currency": "JPY",
+        "time": "2026-12-18T06:30:00+00:00",
+        "title": "BOJ Press Conference"
       }
     ],
     "ok": true
@@ -87,7 +112,7 @@
       "side": "SHORT"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-11T21:30:00+00:00",
+      "candle_time": "2026-12-13T20:45:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
@@ -99,7 +124,7 @@
       "side": "SHORT"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-11T04:00:00+00:00",
+      "candle_time": "2026-12-13T20:45:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
@@ -308,8 +333,6 @@
     "628993e3a5b6"
   ],
   "seen_macro": [
-    "3bc5d06c9463",
-    "119663c5b288",
     "0c6d71b13439",
     "2d9c5d6af368",
     "74ee59375ab7",
@@ -607,7 +630,9 @@
     "9d3677e8ecb7",
     "b34eda6e5962",
     "34636c5f3208",
-    "5a7af82a2b2b"
+    "5a7af82a2b2b",
+    "d8e65b4cdece",
+    "fab3f6487342"
   ],
   "tg_offset": null
 }

@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-16T07:53:04.923615+00:00",
+    "checked_at": "2026-12-16T18:27:46.356403+00:00",
     "events": [
       {
         "currency": "GBP",
@@ -98,7 +98,7 @@
       "side": "SHORT"
     },
     "DOGEUSDT": {
-      "candle_time": "2026-12-05T18:30:00+00:00",
+      "candle_time": "2026-12-16T21:00:00+00:00",
       "side": "SHORT"
     },
     "ETHUSDT": {
@@ -108,23 +108,23 @@
       "side": "LONG"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-16T08:00:00+00:00",
+      "candle_time": "2026-12-16T22:30:00+00:00",
       "side": "SHORT"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-15T21:30:00+00:00",
+      "candle_time": "2026-12-16T19:45:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
-      "candle_time": "2026-12-14T07:30:00+00:00",
-      "side": "LONG"
+      "candle_time": "2026-12-16T20:30:00+00:00",
+      "side": "SHORT"
     },
     "SOLUSDT": {
-      "candle_time": "2026-12-11T04:30:00+00:00",
+      "candle_time": "2026-12-16T19:15:00+00:00",
       "side": "SHORT"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-16T10:30:00+00:00",
+      "candle_time": "2026-12-16T22:45:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
@@ -132,11 +132,11 @@
       "side": "SHORT"
     },
     "XRPUSDT": {
-      "candle_time": "2026-12-11T05:15:00+00:00",
+      "candle_time": "2026-12-16T21:00:00+00:00",
       "side": "SHORT"
     }
   },
-  "last_fx_daily_date": "2026-12-16",
+  "last_fx_daily_date": "2026-12-17",
   "last_summary_date": "2026-12-16",
   "seen_events": [
     "923e9984078f",
@@ -335,10 +335,10 @@
     "e9929fa3accd",
     "12bc1920dd1b",
     "781da70f6dbb",
-    "a5a4ed62089a"
+    "a5a4ed62089a",
+    "2b461dc82d2d"
   ],
   "seen_macro": [
-    "c4b8f5b11394",
     "d158c3d13213",
     "b6f6fb04b835",
     "bd1f8157a0f5",
@@ -637,7 +637,8 @@
     "05e225093aaa",
     "2a3930ebd93d",
     "a326472d34c3",
-    "32791c5c10ce"
+    "32791c5c10ce",
+    "4db7c15f9d59"
   ],
   "tg_offset": null
 }

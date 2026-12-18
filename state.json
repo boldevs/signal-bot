@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-18T01:32:30.857211+00:00",
+    "checked_at": "2026-12-18T08:37:12.762894+00:00",
     "events": [
       {
         "currency": "GBP",
@@ -64,12 +64,12 @@
       },
       {
         "currency": "JPY",
-        "time": "2026-12-18T03:30:00+00:00",
+        "time": "2026-12-18T02:53:00+00:00",
         "title": "BOJ Policy Rate"
       },
       {
         "currency": "JPY",
-        "time": "2026-12-18T03:30:00+00:00",
+        "time": "2026-12-18T02:53:00+00:00",
         "title": "Monetary Policy Statement"
       },
       {
@@ -108,11 +108,11 @@
       "side": "LONG"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-18T05:00:00+00:00",
+      "candle_time": "2026-12-18T10:00:00+00:00",
       "side": "SHORT"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-18T04:30:00+00:00",
+      "candle_time": "2026-12-18T11:00:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
@@ -128,7 +128,7 @@
       "side": "SHORT"
     },
     "XAU/USD:15m": {
-      "candle_time": "2026-12-18T04:00:00+00:00",
+      "candle_time": "2026-12-18T08:45:00+00:00",
       "side": "SHORT"
     },
     "XRPUSDT": {
@@ -339,8 +339,6 @@
     "2b461dc82d2d"
   ],
   "seen_macro": [
-    "197508d8a7e5",
-    "95b7ebc45128",
     "d6f1b0aad152",
     "0e7e21e076e0",
     "e08881658cdf",
@@ -638,7 +636,9 @@
     "14c7d7f84b85",
     "85d0bef8c700",
     "a90d101a428f",
-    "a12f420391fd"
+    "a12f420391fd",
+    "4e24522f9008",
+    "f4f8b32fb5af"
   ],
   "tg_offset": null
 }

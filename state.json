@@ -90,7 +90,7 @@
       "side": "LONG"
     },
     "BNBUSDT": {
-      "candle_time": "2026-12-18T21:30:00+00:00",
+      "candle_time": "2026-12-19T00:00:00+00:00",
       "side": "LONG"
     },
     "BTCUSDT": {
@@ -132,12 +132,12 @@
       "side": "SHORT"
     },
     "XRPUSDT": {
-      "candle_time": "2026-12-18T21:30:00+00:00",
+      "candle_time": "2026-12-18T23:15:00+00:00",
       "side": "LONG"
     }
   },
   "last_fx_daily_date": "2026-12-18",
-  "last_summary_date": "2026-12-18",
+  "last_summary_date": "2026-12-19",
   "seen_events": [
     "923e9984078f",
     "c93d41de1ccb",
@@ -339,7 +339,6 @@
     "2b461dc82d2d"
   ],
   "seen_macro": [
-    "2943a02d9a42",
     "bfdeff51144d",
     "cd659501d25a",
     "c6e9ac0a139e",
@@ -638,7 +637,8 @@
     "727efdb7c43b",
     "d7add3afc5a8",
     "c331fc406cf6",
-    "6ebffdfdbcd5"
+    "6ebffdfdbcd5",
+    "6d132be924f2"
   ],
   "tg_offset": null
 }

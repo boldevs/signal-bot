@@ -1,81 +1,21 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-18T20:41:53.548792+00:00",
+    "checked_at": "2026-12-20T21:04:16.019529+00:00",
     "events": [
       {
-        "currency": "GBP",
-        "time": "2026-12-15T07:00:00+00:00",
-        "title": "Unemployment Rate"
+        "currency": "USD",
+        "time": "2026-12-23T13:30:00+00:00",
+        "title": "Core PCE Price Index m/m"
       },
       {
         "currency": "USD",
-        "time": "2026-12-15T13:30:00+00:00",
-        "title": "Core PPI m/m"
-      },
-      {
-        "currency": "USD",
-        "time": "2026-12-15T13:30:00+00:00",
-        "title": "PPI m/m"
-      },
-      {
-        "currency": "GBP",
-        "time": "2026-12-16T07:00:00+00:00",
-        "title": "CPI y/y"
-      },
-      {
-        "currency": "USD",
-        "time": "2026-12-16T13:30:00+00:00",
-        "title": "Core Retail Sales m/m"
-      },
-      {
-        "currency": "USD",
-        "time": "2026-12-16T13:30:00+00:00",
-        "title": "Retail Sales m/m"
-      },
-      {
-        "currency": "GBP",
-        "time": "2026-12-17T12:00:00+00:00",
-        "title": "Monetary Policy Summary"
-      },
-      {
-        "currency": "GBP",
-        "time": "2026-12-17T12:00:00+00:00",
-        "title": "MPC Official Bank Rate Votes"
-      },
-      {
-        "currency": "GBP",
-        "time": "2026-12-17T12:00:00+00:00",
-        "title": "Official Bank Rate"
-      },
-      {
-        "currency": "EUR",
-        "time": "2026-12-17T13:15:00+00:00",
-        "title": "Main Refinancing Rate"
-      },
-      {
-        "currency": "EUR",
-        "time": "2026-12-17T13:15:00+00:00",
-        "title": "Monetary Policy Statement"
-      },
-      {
-        "currency": "EUR",
-        "time": "2026-12-17T13:45:00+00:00",
-        "title": "ECB Press Conference"
+        "time": "2026-12-23T13:30:00+00:00",
+        "title": "Final GDP q/q"
       },
       {
         "currency": "JPY",
-        "time": "2026-12-18T02:53:00+00:00",
-        "title": "BOJ Policy Rate"
-      },
-      {
-        "currency": "JPY",
-        "time": "2026-12-18T02:53:00+00:00",
-        "title": "Monetary Policy Statement"
-      },
-      {
-        "currency": "JPY",
-        "time": "2026-12-18T06:30:00+00:00",
-        "title": "BOJ Press Conference"
+        "time": "2026-12-24T01:05:00+00:00",
+        "title": "BOJ Gov Ueda Speaks"
       }
     ],
     "ok": true
@@ -106,11 +46,11 @@
       "side": "LONG"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-18T20:30:00+00:00",
+      "candle_time": "2026-12-20T21:30:00+00:00",
       "side": "SHORT"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-18T20:15:00+00:00",
+      "candle_time": "2026-12-20T22:45:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
@@ -122,7 +62,7 @@
       "side": "LONG"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-18T20:15:00+00:00",
+      "candle_time": "2026-12-20T23:00:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
@@ -134,7 +74,7 @@
       "side": "LONG"
     }
   },
-  "last_fx_daily_date": "2026-12-18",
+  "last_fx_daily_date": "2026-12-21",
   "last_summary_date": "2026-12-20",
   "seen_events": [
     "923e9984078f",

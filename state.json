@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-20T21:04:16.019529+00:00",
+    "checked_at": "2026-12-21T03:05:45.591258+00:00",
     "events": [
       {
         "currency": "USD",
@@ -26,8 +26,8 @@
       "side": "LONG"
     },
     "AVAXUSDT": {
-      "candle_time": "2026-12-20T13:45:00+00:00",
-      "side": "LONG"
+      "candle_time": "2026-12-21T05:00:00+00:00",
+      "side": "SHORT"
     },
     "BNBUSDT": {
       "candle_time": "2026-12-19T12:30:00+00:00",
@@ -46,11 +46,13 @@
       "side": "LONG"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-20T21:30:00+00:00",
+      "candle_time": "2026-12-21T05:15:00+00:00",
       "side": "SHORT"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-20T22:45:00+00:00",
+      "candle_time": "2026-12-21T04:45:00+00:00",
+      "msg_id": 648,
+      "sent_at": "2026-12-21T05:05:33.209286+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
@@ -62,11 +64,11 @@
       "side": "LONG"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-20T23:00:00+00:00",
+      "candle_time": "2026-12-21T04:45:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
-      "candle_time": "2026-12-18T21:15:00+00:00",
+      "candle_time": "2026-12-21T04:00:00+00:00",
       "side": "SHORT"
     },
     "XRPUSDT": {
@@ -75,7 +77,7 @@
     }
   },
   "last_fx_daily_date": "2026-12-21",
-  "last_summary_date": "2026-12-20",
+  "last_summary_date": "2026-12-21",
   "seen_events": [
     "923e9984078f",
     "c93d41de1ccb",
@@ -277,7 +279,6 @@
     "2b461dc82d2d"
   ],
   "seen_macro": [
-    "cd659501d25a",
     "c6e9ac0a139e",
     "a8e8a34ce70e",
     "cac24bdb7491",
@@ -576,7 +577,8 @@
     "c331fc406cf6",
     "6ebffdfdbcd5",
     "6d132be924f2",
-    "0d9e4bc679c9"
+    "0d9e4bc679c9",
+    "dc33d5914473"
   ],
   "tg_offset": null
 }

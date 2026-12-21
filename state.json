@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-21T09:08:46.993872+00:00",
+    "checked_at": "2026-12-21T15:10:38.875238+00:00",
     "events": [
       {
         "currency": "USD",
@@ -34,7 +34,7 @@
       "side": "SHORT"
     },
     "BTCUSDT": {
-      "candle_time": "2026-12-21T08:00:00+00:00",
+      "candle_time": "2026-12-21T16:15:00+00:00",
       "side": "SHORT"
     },
     "DOGEUSDT": {
@@ -46,11 +46,11 @@
       "side": "SHORT"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-21T08:30:00+00:00",
+      "candle_time": "2026-12-21T16:15:00+00:00",
       "side": "SHORT"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-21T09:00:00+00:00",
+      "candle_time": "2026-12-21T15:30:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
@@ -62,11 +62,11 @@
       "side": "LONG"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-21T06:00:00+00:00",
+      "candle_time": "2026-12-21T15:45:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
-      "candle_time": "2026-12-21T10:00:00+00:00",
+      "candle_time": "2026-12-21T13:15:00+00:00",
       "side": "SHORT"
     },
     "XRPUSDT": {
@@ -277,10 +277,6 @@
     "2b461dc82d2d"
   ],
   "seen_macro": [
-    "cac24bdb7491",
-    "f456aef88772",
-    "b5ceac965c1e",
-    "fe1b410cb27d",
     "7efc3f50a729",
     "8ad74f4d58f2",
     "e0f927991df0",
@@ -576,7 +572,11 @@
     "0d9e4bc679c9",
     "dc33d5914473",
     "ebdcbe46a188",
-    "d8aa37dfa826"
+    "d8aa37dfa826",
+    "7f074feb5f76",
+    "1582dd897fa1",
+    "ad6a3b0f23d3",
+    "7d57862bd3e4"
   ],
   "tg_offset": null
 }

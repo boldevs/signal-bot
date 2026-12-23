@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-23T09:35:20.305767+00:00",
+    "checked_at": "2026-12-23T15:39:39.541612+00:00",
     "events": [
       {
         "currency": "USD",
@@ -46,11 +46,11 @@
       "side": "LONG"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-23T12:00:00+00:00",
+      "candle_time": "2026-12-23T19:15:00+00:00",
       "side": "SHORT"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-23T11:30:00+00:00",
+      "candle_time": "2026-12-23T19:15:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
@@ -62,7 +62,7 @@
       "side": "LONG"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-23T11:00:00+00:00",
+      "candle_time": "2026-12-23T19:15:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
@@ -281,9 +281,6 @@
     "7e1e09d080b8"
   ],
   "seen_macro": [
-    "f0b49bae0c96",
-    "d4c913a03075",
-    "d8c9d0b8fdc5",
     "a45a57e55c43",
     "ee9af28e575b",
     "d54aabbfea5d",
@@ -580,7 +577,10 @@
     "22d41ba8b182",
     "074f350069e4",
     "ddf0dbd951ca",
-    "7196debeff98"
+    "7196debeff98",
+    "8d798a289cab",
+    "d16f5f21febd",
+    "578745d6ed95"
   ],
   "tg_offset": null
 }

@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-23T21:41:06.988783+00:00",
+    "checked_at": "2026-12-24T03:42:58.630964+00:00",
     "events": [
       {
         "currency": "USD",
@@ -14,7 +14,7 @@
       },
       {
         "currency": "JPY",
-        "time": "2026-12-24T01:05:00+00:00",
+        "time": "2026-12-24T04:35:00+00:00",
         "title": "BOJ Gov Ueda Speaks"
       }
     ],
@@ -42,27 +42,29 @@
       "side": "LONG"
     },
     "ETHUSDT": {
-      "candle_time": "2026-12-23T02:30:00+00:00",
+      "candle_time": "2026-12-24T03:45:00+00:00",
       "side": "LONG"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-23T23:45:00+00:00",
+      "candle_time": "2026-12-24T06:30:00+00:00",
+      "msg_id": 668,
+      "sent_at": "2026-12-24T06:50:15.917333+00:00",
       "side": "SHORT"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-23T23:45:00+00:00",
+      "candle_time": "2026-12-24T06:30:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
-      "candle_time": "2026-12-23T04:00:00+00:00",
-      "side": "SHORT"
+      "candle_time": "2026-12-24T04:15:00+00:00",
+      "side": "LONG"
     },
     "SOLUSDT": {
       "candle_time": "2026-12-20T16:45:00+00:00",
       "side": "LONG"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-24T00:45:00+00:00",
+      "candle_time": "2026-12-24T04:45:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
@@ -278,10 +280,10 @@
     "07586bc8ae3d",
     "3a35a2ff0544",
     "d60536525a9b",
-    "7e1e09d080b8"
+    "7e1e09d080b8",
+    "42dc2dae8997"
   ],
   "seen_macro": [
-    "ee9af28e575b",
     "d54aabbfea5d",
     "7a0859f8dd19",
     "503aa2a2a911",
@@ -580,7 +582,8 @@
     "8d798a289cab",
     "d16f5f21febd",
     "578745d6ed95",
-    "e4651b2b9715"
+    "e4651b2b9715",
+    "064bae1e1865"
   ],
   "tg_offset": null
 }

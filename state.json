@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-24T21:46:43.264489+00:00",
+    "checked_at": "2026-12-25T03:48:45.849411+00:00",
     "events": [
       {
         "currency": "USD",
@@ -34,7 +34,7 @@
       "side": "LONG"
     },
     "BTCUSDT": {
-      "candle_time": "2026-12-24T22:00:00+00:00",
+      "candle_time": "2026-12-25T04:30:00+00:00",
       "side": "LONG"
     },
     "DOGEUSDT": {
@@ -46,11 +46,11 @@
       "side": "LONG"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-25T00:15:00+00:00",
+      "candle_time": "2026-12-25T05:45:00+00:00",
       "side": "LONG"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-24T23:45:00+00:00",
+      "candle_time": "2026-12-25T05:30:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
@@ -62,7 +62,7 @@
       "side": "LONG"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-25T00:15:00+00:00",
+      "candle_time": "2026-12-25T05:15:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
@@ -70,7 +70,7 @@
       "side": "SHORT"
     },
     "XRPUSDT": {
-      "candle_time": "2026-12-24T13:00:00+00:00",
+      "candle_time": "2026-12-25T03:30:00+00:00",
       "side": "LONG"
     }
   },

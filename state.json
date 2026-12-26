@@ -30,11 +30,11 @@
       "side": "LONG"
     },
     "BNBUSDT": {
-      "candle_time": "2026-12-25T14:00:00+00:00",
+      "candle_time": "2026-12-26T00:30:00+00:00",
       "side": "LONG"
     },
     "BTCUSDT": {
-      "candle_time": "2026-12-25T07:30:00+00:00",
+      "candle_time": "2026-12-26T00:15:00+00:00",
       "side": "LONG"
     },
     "DOGEUSDT": {
@@ -42,7 +42,7 @@
       "side": "LONG"
     },
     "ETHUSDT": {
-      "candle_time": "2026-12-24T14:45:00+00:00",
+      "candle_time": "2026-12-26T00:30:00+00:00",
       "side": "LONG"
     },
     "EUR/USD:15m": {
@@ -54,7 +54,7 @@
       "side": "LONG"
     },
     "LINKUSDT": {
-      "candle_time": "2026-12-24T23:00:00+00:00",
+      "candle_time": "2026-12-26T02:15:00+00:00",
       "side": "LONG"
     },
     "SOLUSDT": {
@@ -75,7 +75,7 @@
     }
   },
   "last_fx_daily_date": "2026-12-25",
-  "last_summary_date": "2026-12-25",
+  "last_summary_date": "2026-12-26",
   "seen_events": [
     "923e9984078f",
     "c93d41de1ccb",

@@ -1,21 +1,11 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-25T21:55:07.732050+00:00",
+    "checked_at": "2026-12-27T21:01:26.221959+00:00",
     "events": [
       {
         "currency": "USD",
-        "time": "2026-12-23T13:30:00+00:00",
-        "title": "Core PCE Price Index m/m"
-      },
-      {
-        "currency": "USD",
-        "time": "2026-12-23T13:30:00+00:00",
-        "title": "Final GDP q/q"
-      },
-      {
-        "currency": "JPY",
-        "time": "2026-12-24T03:44:00+00:00",
-        "title": "BOJ Gov Ueda Speaks"
+        "time": "2026-12-30T19:00:00+00:00",
+        "title": "FOMC Meeting Minutes"
       }
     ],
     "ok": true

@@ -30,19 +30,19 @@
       "side": "SHORT"
     },
     "BNBUSDT": {
-      "candle_time": "2026-12-26T00:30:00+00:00",
+      "candle_time": "2026-12-27T12:30:00+00:00",
       "side": "LONG"
     },
     "BTCUSDT": {
-      "candle_time": "2026-12-26T00:15:00+00:00",
+      "candle_time": "2026-12-27T12:30:00+00:00",
       "side": "LONG"
     },
     "DOGEUSDT": {
-      "candle_time": "2026-12-24T17:15:00+00:00",
-      "side": "LONG"
+      "candle_time": "2026-12-27T09:45:00+00:00",
+      "side": "SHORT"
     },
     "ETHUSDT": {
-      "candle_time": "2026-12-26T19:15:00+00:00",
+      "candle_time": "2026-12-27T13:00:00+00:00",
       "side": "LONG"
     },
     "EUR/USD:15m": {
@@ -70,7 +70,7 @@
       "side": "SHORT"
     },
     "XRPUSDT": {
-      "candle_time": "2026-12-25T13:45:00+00:00",
+      "candle_time": "2026-12-27T13:00:00+00:00",
       "side": "LONG"
     }
   },
@@ -285,7 +285,6 @@
     "20cf3f04533e"
   ],
   "seen_macro": [
-    "d54aabbfea5d",
     "7a0859f8dd19",
     "503aa2a2a911",
     "713633fc8874",
@@ -584,7 +583,8 @@
     "d16f5f21febd",
     "578745d6ed95",
     "e4651b2b9715",
-    "064bae1e1865"
+    "064bae1e1865",
+    "b28b062a64e1"
   ],
   "tg_offset": null
 }

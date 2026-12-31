@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2026-12-30T14:59:43.025034+00:00",
+    "checked_at": "2026-12-30T21:05:09.445433+00:00",
     "events": [
       {
         "currency": "USD",
@@ -12,8 +12,8 @@
   },
   "last_alert": {
     "ADAUSDT": {
-      "candle_time": "2026-12-28T09:30:00+00:00",
-      "side": "SHORT"
+      "candle_time": "2026-12-30T23:00:00+00:00",
+      "side": "LONG"
     },
     "AVAXUSDT": {
       "candle_time": "2026-12-29T11:45:00+00:00",
@@ -28,7 +28,7 @@
       "side": "SHORT"
     },
     "DOGEUSDT": {
-      "candle_time": "2026-12-28T11:15:00+00:00",
+      "candle_time": "2026-12-30T21:45:00+00:00",
       "side": "SHORT"
     },
     "ETHUSDT": {
@@ -36,27 +36,27 @@
       "side": "LONG"
     },
     "EUR/USD:15m": {
-      "candle_time": "2026-12-30T19:15:00+00:00",
+      "candle_time": "2026-12-31T01:45:00+00:00",
       "side": "SHORT"
     },
     "GBP/USD:15m": {
-      "candle_time": "2026-12-30T19:45:00+00:00",
+      "candle_time": "2026-12-31T01:45:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
-      "candle_time": "2026-12-29T22:30:00+00:00",
+      "candle_time": "2026-12-30T20:45:00+00:00",
       "side": "SHORT"
     },
     "SOLUSDT": {
-      "candle_time": "2026-12-28T11:15:00+00:00",
+      "candle_time": "2026-12-30T21:45:00+00:00",
       "side": "SHORT"
     },
     "USD/JPY:15m": {
-      "candle_time": "2026-12-30T19:45:00+00:00",
+      "candle_time": "2026-12-31T02:15:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
-      "candle_time": "2026-12-30T19:15:00+00:00",
+      "candle_time": "2026-12-31T00:45:00+00:00",
       "side": "SHORT"
     },
     "XRPUSDT": {
@@ -64,8 +64,8 @@
       "side": "SHORT"
     }
   },
-  "last_fx_daily_date": "2026-12-30",
-  "last_summary_date": "2026-12-30",
+  "last_fx_daily_date": "2026-12-31",
+  "last_summary_date": "2026-12-31",
   "seen_events": [
     "923e9984078f",
     "c93d41de1ccb",
@@ -275,7 +275,6 @@
     "20cf3f04533e"
   ],
   "seen_macro": [
-    "703b6731250c",
     "0190d6ac99ea",
     "ea63b8dc938c",
     "2387b07b519a",
@@ -574,7 +573,8 @@
     "a39c22bd04b3",
     "8af5d47b4da1",
     "3bd4e58a80b2",
-    "b2130cb6bfcd"
+    "b2130cb6bfcd",
+    "4e085c2589e4"
   ],
   "tg_offset": null
 }

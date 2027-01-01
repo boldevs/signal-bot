@@ -1,6 +1,6 @@
 {
   "fx_calendar": {
-    "checked_at": "2027-01-01T04:45:53.104919+00:00",
+    "checked_at": "2027-01-01T10:46:13.087584+00:00",
     "events": [
       {
         "currency": "USD",
@@ -32,15 +32,15 @@
       "side": "SHORT"
     },
     "ETHUSDT": {
-      "candle_time": "2026-12-31T09:00:00+00:00",
+      "candle_time": "2027-01-01T15:00:00+00:00",
       "side": "LONG"
     },
     "EUR/USD:15m": {
-      "candle_time": "2027-01-01T08:15:00+00:00",
+      "candle_time": "2027-01-01T15:00:00+00:00",
       "side": "SHORT"
     },
     "GBP/USD:15m": {
-      "candle_time": "2027-01-01T08:30:00+00:00",
+      "candle_time": "2027-01-01T15:00:00+00:00",
       "side": "SHORT"
     },
     "LINKUSDT": {
@@ -52,11 +52,11 @@
       "side": "SHORT"
     },
     "USD/JPY:15m": {
-      "candle_time": "2027-01-01T06:45:00+00:00",
+      "candle_time": "2027-01-01T15:00:00+00:00",
       "side": "LONG"
     },
     "XAU/USD:15m": {
-      "candle_time": "2027-01-01T08:45:00+00:00",
+      "candle_time": "2027-01-01T14:00:00+00:00",
       "side": "SHORT"
     },
     "XRPUSDT": {

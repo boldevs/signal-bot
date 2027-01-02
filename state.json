@@ -16,19 +16,19 @@
       "side": "LONG"
     },
     "AVAXUSDT": {
-      "candle_time": "2027-01-01T18:15:00+00:00",
-      "side": "LONG"
+      "candle_time": "2027-01-02T07:45:00+00:00",
+      "side": "SHORT"
     },
     "BNBUSDT": {
-      "candle_time": "2026-12-31T09:00:00+00:00",
-      "side": "LONG"
+      "candle_time": "2027-01-02T09:30:00+00:00",
+      "side": "SHORT"
     },
     "BTCUSDT": {
-      "candle_time": "2026-12-31T09:00:00+00:00",
-      "side": "LONG"
+      "candle_time": "2027-01-02T09:45:00+00:00",
+      "side": "SHORT"
     },
     "DOGEUSDT": {
-      "candle_time": "2027-01-01T00:15:00+00:00",
+      "candle_time": "2027-01-02T09:45:00+00:00",
       "side": "SHORT"
     },
     "ETHUSDT": {
@@ -48,7 +48,7 @@
       "side": "LONG"
     },
     "SOLUSDT": {
-      "candle_time": "2026-12-30T21:45:00+00:00",
+      "candle_time": "2027-01-02T09:30:00+00:00",
       "side": "SHORT"
     },
     "USD/JPY:15m": {
@@ -60,7 +60,7 @@
       "side": "SHORT"
     },
     "XRPUSDT": {
-      "candle_time": "2026-12-31T20:30:00+00:00",
+      "candle_time": "2027-01-02T09:30:00+00:00",
       "side": "SHORT"
     }
   },
